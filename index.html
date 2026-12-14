@@ -1420,12 +1420,23 @@ document.addEventListener('click',async e=>{const a=e.target.closest&&e.target.c
 .st.on mark.hl,.st.on mark.ag,.st.on mark.ot{background:#E5EAF0;color:#202D3F}
 .st.on mark.ag{background:#D5EAFF;color:#114F83}
 .st.on mark.ot{background:#FFDFC2;color:#A23E05}
-/* white surfaces keep their shape with a hairline */
-.viz .card,.viz .col,.viz .bub2,.viz .wk,.viz .axc,.viz .tk,.viz .sm>div,.viz .qd>div,.viz .pf>*,.viz .pp .s,.viz .nl2 .zo,.viz .fd .it,.viz .fd .bub.ai{outline:1px solid var(--rule);outline-offset:-1px}
-.viz .card.hot,.viz .qd .goal{outline-color:var(--accent)}
-.viz svg rect[fill="var(--panel)"]{stroke:var(--rule)}
+/* figures: soft neutral cells, filled highlights, one solid takeaway */
+.viz .card,.viz .col,.viz .wk,.viz .tk,.viz .sm>div:not(.h),.viz .qd>div,.viz .pf .st2,.viz .nl2 .zo{background:#F4F6F8!important}
+.viz svg rect[fill="var(--panel)"]{fill:#F4F6F8}
 .viz svg circle[stroke="var(--panel)"]{stroke:var(--track)}
 .viz .sw[style*="--panel"],.viz .bar .t,.viz .pp .s{background:var(--track)!important}
+.viz .sm>.h{padding:2px 10px 8px;border-bottom:2px solid var(--track);border-radius:0;align-self:end;font-weight:600}
+.viz .sm>.h:last-child{color:#114F83;border-color:var(--agree)}
+.viz .sm .x,.viz .qd .on2,.viz .pf .p1,.viz .pf .p2,.viz .bub2,.viz .fd .it.a,.viz .fd .bub.ai{box-shadow:none}
+.viz .pf .st2.p1,.viz .pf .st2.p2{background:#E5EAF0!important}
+.viz .pp .w{box-shadow:inset 0 0 0 1.5px var(--track)}
+#L-loop .card.hot,#L-flat .card.hot,#L-ledger .card.hot,#L-memory .card.hot,#L-karny .card.hot,#L-spec .card.hot,#L-beliefs .card.hot,#L-sig .sm>div.x,#L-candor .qd>div.on2,#L-obj .bub2.a,#L-feeds .it.a,#L-feeds .bub.ai,#L-axel .r[data-k="3"] .ax{background:#D5EAFF!important}
+#L-loop .card.hot b,#L-flat .card.hot b,#L-ledger .card.hot b,#L-memory .card.hot b,#L-karny .card.hot b,#L-spec .card.hot b,#L-beliefs .card.hot b,#L-sig .sm>div.x b,#L-candor .qd>div.on2 b,#L-obj .bub2.a b,#L-feeds .it.a b,#L-feeds .bub.ai b,#L-axel .r[data-k="3"] .ax b{color:#114F83!important}
+#L-candor .qd>div.goal,#L-obj .bub2.n,#L-beliefs .r:first-child>.card:not(.hot),#L-beliefs .grid2>.card:first-child,#L-axel .r[data-k="1"] .ax{background:#FFDFC2!important}
+#L-candor .qd>div.goal b,#L-obj .bub2.n b,#L-beliefs .r:first-child>.card:not(.hot) b,#L-beliefs .grid2>.card:first-child b,#L-axel .r[data-k="1"] .ax b{color:#A23E05!important}
+#L-axel .r[data-k="1"] .ax,#L-axel .r[data-k="3"] .ax{border-radius:10px}
+#L-abs .card.hot,#L-hyp .card.hot,#L-clear .card.hot,#L-base .card.cool,#L-compare .card.hot,#L-fields .card.hot,#L-tried .card.cool,#L-models .card.hot,#L-comb .card.hot,#L-concl .card.hot,#L-meas .card.hot,#L-limx .card.hot,#L-limits .card.hot{background:#202D3F!important}
+#L-abs .card.hot,#L-hyp .card.hot,#L-clear .card.hot,#L-base .card.cool,#L-compare .card.hot,#L-fields .card.hot,#L-tried .card.cool,#L-models .card.hot,#L-comb .card.hot,#L-concl .card.hot,#L-meas .card.hot,#L-limx .card.hot,#L-limits .card.hot,#L-abs .card.hot *,#L-hyp .card.hot *,#L-clear .card.hot *,#L-base .card.cool *,#L-compare .card.hot *,#L-fields .card.hot *,#L-tried .card.cool *,#L-models .card.hot *,#L-comb .card.hot *,#L-concl .card.hot *,#L-meas .card.hot *,#L-limx .card.hot *,#L-limits .card.hot *{color:#FFFFFF!important}
 .cl a.on{box-shadow:inset 3px 0 0 var(--accent)}
 .mleg .four,.kinds .mleg .two{display:none}.kinds .mleg .four{display:inline}
 .viz .mo .md{transition:transform 1s cubic-bezier(.4,0,.2,1),width 1s,height 1s,opacity .6s,background-color .6s}
